@@ -4,7 +4,6 @@ go 1.13
 
 require (
 	github.com/IBM/keyprotect-go-client v0.5.1
-	github.com/aws/aws-sdk-go v1.44.164
 	github.com/golang/mock v1.6.0
 	github.com/hashicorp/vault/api v1.10.0
 	github.com/hashicorp/vault/api/auth/approle v0.5.0
